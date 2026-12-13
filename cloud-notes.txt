@@ -1,0 +1,5 @@
+Cloud Computing Lab
+
+GitHub is a cloud-based development platform.
+It provides version control and collaboration facilities.
+It allows developers to manage project files online.
